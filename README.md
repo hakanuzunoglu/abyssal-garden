@@ -1,5 +1,7 @@
 # Abyssal Garden
 
+_Hosted on Hakan's hu-mini: this copy is served from the fork's `main`, by release._
+
 **A dreamy underwater world you can swim through, right in your browser.**
 
 Towering kelp forests, sunbeams pouring through a rippling surface, a sunken ship, manta rays gliding overhead.
